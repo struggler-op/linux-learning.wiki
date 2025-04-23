@@ -6,10 +6,10 @@
    - **Cost & Security** 💰🔐: Cuts costs, secures data.
 
 2. **Avionics (Aircraft Systems)** 🛩️ 
-	- **Real-Time Linux**📟 : 🕒 ⟶ Powers **time-critical systems** for: 
+	- **Real-Time Linux**📟 <span title="Go to resources to know more">🛈</span>: 🕒 ⟶ Powers **time-critical systems** for: 
 		- ✈️ Flight Control  
 		- 🧭 Navigation  
-		- 🔧 Engine Monitoring  
+		- 🔧 Engine Monitoring
 	- 🛠️ **Customized Avionics Software** : 🎯 Tailored for specific aircraft needs  
 
 3. 🏢 **Airport Kiosks & Self-Check-in**
