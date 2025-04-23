@@ -1,2 +1,4 @@
 - [Operating System](Operating-System)
   - [What is operating System](Operating-System#what-is-operating-system)
+  - [What OS Does](Operating-System#what-os-does)
+  - [Types of OS](Operating-System#types-of-os)
