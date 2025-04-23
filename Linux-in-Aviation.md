@@ -1,4 +1,4 @@
-### Key Areas Linux in Aviation:
+### Key Areas Linux in Aviation
 
 1. **Airline Systems** ✈️  
    - **Flight Management** 🛫: Scheduling, booking, tracking.  
