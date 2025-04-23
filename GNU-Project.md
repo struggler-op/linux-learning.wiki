@@ -114,7 +114,10 @@ some more notable GNU utilities developed over years:
 - **What It Is**: Free implementation of the OpenPGP standard for encrypting and signing data  
 - **Common Uses**: Email encryption, file integrity verification
 
-### Context in the 1990s:
+---
+
+**Context in the 1990s**
+
 The early 1990s was a time when the **GNU Project** was expanding its core utilities, and GNU/Linux, which combined the **Linux kernel** with GNU utilities, was growing in popularity. These utilities were pivotal to the development of the free and open-source software ecosystem. The mid-1990s would also see the rise of **Linux distributions**, such as **Slackware** (1993) and **Debian** (1993), which relied heavily on GNU software to form a fully functional operating system.
 
 Over the years, many utilities and software tools have been developed under the GNU project, all of which are licensed under the GNU General Public License (GPL).
