@@ -1,5 +1,3 @@
-History of Unix & Linux
-
 #### 🧾 **UNIX Origins**
 - **1970**: UNIX developed at AT&T Bell Labs by **Ken Thompson & Dennis Ritchie**  
   → Introduced key OS features (processes, file systems, etc.)  
