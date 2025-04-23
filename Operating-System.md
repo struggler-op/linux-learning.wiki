@@ -5,7 +5,7 @@
 
 ---
 
-### 🧩 What OS Does:
+### 🧩 What OS Does
 - ▶️ **Runs Programs**  
 - 📁 **Manages Files**  
 - 🧠 **Controls Hardware** (CPU, RAM, Storage)  
@@ -13,7 +13,7 @@
 
 ---
 
-### 📦 Types of OS:
+### 📦 Types of OS
 - 🖥️ **Desktop** (Windows, macOS)  
 - 🌐 **Server** (Linux Server, Windows Server)  
 - 📱 **Mobile** (Android, iOS)  
