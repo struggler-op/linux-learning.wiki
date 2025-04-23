@@ -8,7 +8,7 @@
 
 ---
 
-### 🐧 Why Learn Linux? – Quick 
+### 🐧 Why Learn Linux? – Quick Facts
 
 - 🌐 **Used by Corporates**:  
   - Dominates **servers** & **cloud computing**
