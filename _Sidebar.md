@@ -12,3 +12,4 @@
   - [Linux in Aviation](linux-in-aviation)
   - [Real-Time Linux](Real%E2%80%90Time-Linux)
   - [GNU Project](GNU-Project)
+  - [Hardware as a file in Linux](Hardware-As-Files-in-Linux)
