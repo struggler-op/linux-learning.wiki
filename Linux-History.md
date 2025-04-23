@@ -3,8 +3,8 @@
   → Introduced key OS features (processes, file systems, etc.)  
 - **Setback**: Not free, proprietary versions → costly & restrictive
 
-#### 🐧 **GNU Project**
-- **1983**: **GNU = GNU’s Not Unix** by **Richard Stallman**  
+#### 🐧 **GNU  Project**
+- **1983**: **GNU <span title="Go to resources to know more">🛈</span> = GNU’s Not Unix** by **Richard Stallman**  
   → Goal: Free UNIX-like OS  
   → Created UNIX-compatible tools & utilities  
 - **Setback**: No kernel = incomplete OS
