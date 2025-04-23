@@ -27,4 +27,4 @@
 - 🧩 **Customizable**:  
   - Free & **Open Source**
 
-> Note: To understand Linux with the help of an example in aviation click here
+> Note: To understand Linux with the help of an example in aviation [click here](/Resources#key-areas-linux-in-aviation)
