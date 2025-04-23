@@ -8,7 +8,7 @@
 | **Cost** | Free (most distributions) | Paid license (Windows Home, Pro, etc.) |
 | **User Interface (UI)** | Multiple desktop environments (GNOME, KDE, etc.) | Fixed UI (though customizable, limited compared to Linux) |
 | **Security** | More secure by design; fewer viruses | More targeted by malware due to popularity |
-| **File System** | Ext4, Btrfs, XFS, etc. | NTFS, FAT32 |
+| **File System** | Ext4, Btrfs, XFS, etc. <span title="Go to Resources to know more">ℹ️</span>| NTFS, FAT32 |
 | **Command Line Usage** | Integral part of the OS, highly powerful | Less commonly used by average users |
 | **Software Installation** | Package managers (apt, yum, pacman) | .exe installers, Windows Store |
 | **System Resource Usage** | Lightweight, can run on old hardware | Heavier, requires more system resources |
