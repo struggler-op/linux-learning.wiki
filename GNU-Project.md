@@ -1,6 +1,3 @@
-GNU Utilities developed under GNU project: 
-
-
 ### 🐧 **GNU Project in the Early 1990s**
 
 📌 **Well-Established**  
