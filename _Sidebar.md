@@ -2,3 +2,6 @@
   - [What is operating System](Operating-System#what-is-operating-system)
   - [What OS Does](Operating-System#what-os-does)
   - [Types of OS](Operating-System#types-of-os)
+- [Linux](Linux)
+  - [Linux - Quick Facts](Linux#-linux--quick-facts)
+  - [Why Learn Linux? - Quick Facts](Linux#-why-learn-linux--quick-facts)
