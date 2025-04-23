@@ -7,6 +7,7 @@
   - [Why Learn Linux? - Quick Facts](Linux#-why-learn-linux--quick-facts)
 - [Linux History](Linux-History)
 - [Unix VS Linux](Unix-VS-Linux)
+- [Windows VS Linux](Windows-VS-Linux)
 - [Resources](Resources)
   - [Linux in Aviation](linux-in-aviation)
   - [Real-Time Linux](Real%E2%80%90Time-Linux)
