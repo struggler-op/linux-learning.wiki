@@ -71,7 +71,7 @@ Here's a basic visual idea:
 
 🚫 Cons
 
-- Not as advanced as newer file systems like **Btrfs** or **ZFS**
+- Not as advanced as newer file systems like **Btrfs** or **ZFS** <span title="Go to Resources to know more">ℹ️</sapn>
 - No native snapshotting, compression, or checksumming
 - Not ideal for large-scale distributed or high-redundancy systems
 
