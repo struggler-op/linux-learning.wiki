@@ -5,3 +5,5 @@
 - [Linux](Linux)
   - [Linux - Quick Facts](Linux#-linux--quick-facts)
   - [Why Learn Linux? - Quick Facts](Linux#-why-learn-linux--quick-facts)
+- [Resources](Resources)
+  - [Linux in Aviation](Resources#key-areas-linux-in-aviation)
